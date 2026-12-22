@@ -33,7 +33,7 @@ When you update an app, its settings are kept. They also remain after you remove
 
 ![App launcher with the version of each app](images/launcher-version.png)
 
- In most apps, `EXIT` returns to the launcher or the main screen.
+In most apps, `EXIT` returns to the launcher or the main screen.
 
 Some apps also answer an action that you can assign to a key, such as `FM RADIO`, `FOX HUNT`, `BEACON`, `TONE CALL`, `RF LOG`, or `GPS INFO`. The action shows `N/A` until the app is installed. If two apps answer the same action, the one with the lowest number opens. See [Button functions](./Button-functions#custom-button-functions).
 
