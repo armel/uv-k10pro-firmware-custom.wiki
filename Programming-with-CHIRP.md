@@ -53,7 +53,7 @@ Before updating from an earlier version of this firmware:
 
 <img width="406" height="307" alt="Capture d’écran 2026-04-06 à 18 41 46" src="https://github.com/user-attachments/assets/7a82cd02-5368-4b08-ac15-3f0ee210bc75" />
 
-3. Use `File > Load Module...` and select the UV-K10 Pro driver, a file whose name starts with `f4hwn.chirp.uvk10pro`, from the firmware release.
+3. Use `File > Load Module...` and select the UV-K10 Pro driver, a file whose name starts with `f4hwn.chirp.k10-pro`, from the firmware release.
 4. Once the module is loaded, `CHIRP` should offer the `UV-K10 Pro (F4HWN Fusion)` model entry.
 
 ## Download from the radio

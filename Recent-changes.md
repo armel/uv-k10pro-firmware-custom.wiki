@@ -72,7 +72,7 @@ API level 5 adds paged apps, record logs, GPS access, the shared callsign, and m
 1. Flash `v8.0.0`, and keep the cable connected until UV Studio has installed the assets.
 1. Install the v8 apps you need.
 1. Set `MyCall`, `KeyMap`, `GPS`, and `RfLog` to your taste.
-1. Load the v8 CHIRP driver and download a fresh image before you edit your channels.
+1. Load `f4hwn.chirp.k10-pro.v8.0.0.py` in CHIRP and download a fresh image before you edit your channels.
 
 > [!NOTE]
 > The sections below are the history of the firmware for the UV-K1 and UV-K5 V3, from which this one derives. They describe what was true at the time: editions, slots, menus, and keys may differ on the UV-K10 Pro. For the current behavior, use the other pages.
