@@ -38,10 +38,11 @@ If you only want FM, the [Broadcast FM](./FM-broadcast-radio-receiver) app is en
 
 The app keeps 48 FM and 48 AM memories of its own, separate from those of the Broadcast FM app. It reopens on the last page and frequency.
 
-With the `Si4732`, the FM page also shows RDS: the station name and its text.
+With the `Si4732`, the FM page also shows RDS: the station name and its text. For USB, LSB, and CW, use the [HF](./App-HF) app.
 
 ## Related pages
 
 * [Broadcast FM](./FM-broadcast-radio-receiver)
+* [HF](./App-HF)
 * [Application catalog](./Overlay-applications)
 * [Installing and managing overlay apps](./Overlay-apps)
