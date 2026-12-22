@@ -1,14 +1,16 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Minesweeper/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-Minesweeper/).
 
 # Minesweeper
 
-This page documents the `Minesweeper` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `Minesweeper` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1. In the controls below, `UP/LEFT` and `DOWN/RIGHT` refer to these equivalent keys.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
 `Minesweeper` is played on a `15 × 6` field containing 12 mines. The mines are placed only when the first tile is revealed, outside that tile and its neighbours, so the first move is always safe. Reveal every safe tile or correctly flag all 12 mines to win.
+
+![Minesweeper game](images/minesweeper.png)
 
 | Key | Action |
 | --- | --- |

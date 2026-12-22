@@ -1,19 +1,21 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Rapid-Roll/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-Rapid-Roll/).
 
 # Rapid Roll
 
-This page documents the `Rapid Roll` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `Rapid Roll` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1. In the controls below, `UP/LEFT` and `DOWN/RIGHT` refer to these equivalent keys.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
 `Rapid Roll` is a platform game in which the platforms rise toward a spiked ceiling. Move the ball sideways and drop from one safe platform to the next. Spiked platforms, the ceiling, and the bottom of the screen cost a life; crumbling platforms begin to appear from level 3. Hearts award `50` points and restore one life, up to a maximum of five.
 
+![Rapid Roll game](images/rapidroll.png)
+
 | Key | Action |
 | --- | --- |
-| `4` or `UP/LEFT` | Roll left |
-| `6` or `DOWN/RIGHT` | Roll right |
+| `4` or `UP` | Roll left |
+| `6` or `DOWN` | Roll right |
 | `F` | Pause or resume |
 | `M` after game over | Start a new game |
 | `EXIT` | Exit the application |

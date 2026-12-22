@@ -1,5 +1,5 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/Troubleshooting/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/Troubleshooting/).
 
 # Troubleshooting
 
@@ -33,27 +33,52 @@ See also: [Programming with CHIRP](./Programming-with-CHIRP), [Getting started](
 
 Check these points:
 
-1. make sure your firmware build includes logo support
 1. upload the logo with [UV Studio](./UV-Studio#boot-logo) while the radio is started normally
 1. open menu `POnMsg` and select `LOGO`
 1. restart the radio after changing the setting
 
 If the logo looks too dark, too light, or inverted, upload it again from UV Studio and adjust `Threshold` or `Invert colors` before writing it to the radio.
 
-## Text, fonts, menus, or QR screens are blank or corrupted after installing v7
+## Text, fonts, menus, or QR screens are blank or corrupted after an update
 
-The firmware image and its asset pack are separate parts of the v7 package. This symptom usually means that the matching assets were not installed, the cable was disconnected after the DFU stage, or a Multiboot slot contains assets for another build.
+The firmware package has two parts: the program and its assets (fonts, texts, images). This symptom usually means that the assets were not installed, for example because the cable was disconnected too early.
 
-1. Start the affected v7 firmware normally.
-1. Connect it to UV Studio `v2.6.0` or newer.
-1. Open `Flash Firmware` and reselect the exact catalog or local v7 package for the running build.
+1. Start the radio normally and connect it to [UV Studio](./UV-Studio).
+1. Open `Flash Firmware` and select the same firmware version as the one on the radio.
 1. Select `Install firmware assets`.
-1. Keep the cable and power connected until size, build identifier, and CRC verification finish.
-1. Restart and check `SetFnt` plus the menu again.
-
-Do not use an intermediate `.image.bin` build artifact as a release package. When installing v7 into a Multiboot slot, run a v7 firmware during the operation; v6 cannot write the new asset zones.
+1. Keep the cable connected until the verification finishes, then restart the radio.
 
 See also: [UV Studio firmware assets](./UV-Studio#firmware-assets) and [Multiboot and Multiconfig](./Multiboot-and-Multiconfig#installing-a-firmware-in-a-slot).
+
+## My apps no longer start after the update to v8
+
+Apps built for firmware v7 do not run on `v8.0.0`: the launcher shows `UPDATE APP`. Install the v8 version of your apps with [UV Studio](./UV-Studio#apps). Their settings are kept when the app has the same name.
+
+See also: [Overlay apps](./Overlay-apps#compatibility-messages).
+
+## An action shows N/A, or its key only beeps
+
+Several actions open an app: `FM RADIO`, `FOX HUNT`, `BEACON`, `BEAM`, `TONE CALL`, `RF LOG`, `APRS`, `GPS INFO`, and the spectrum analyzer key. Install the matching app first. `GPS INFO` also needs `GPS` set to `ON`.
+
+See also: [Overlay apps](./Overlay-apps) and [Button functions](./Button-functions#custom-button-functions).
+
+## The RF log stays empty
+
+Set `RfLog` to `ON` in the `Radio` menu. It is `OFF` by default. The log starts at that moment.
+
+See also: [RF Log](./App-RF-Log).
+
+## The GPS does not find a position
+
+1. Set `GPS` to `ON` in the menu.
+1. Go outdoors, with a clear view of the sky. A first fix can take several minutes.
+1. Open [GPS Info](./App-GPS-Info) to see the satellites and their signal levels.
+
+## APRS shows Set MyCall
+
+The callsign is empty, or APRS cannot use it. Set `MyCall` in the `Radio` menu to a callsign of one to six letters or digits, without `/`.
+
+See also: [APRS](./App-APRS#before-you-start).
 
 ## I changed a memory channel setting, but it did not stay saved
 
@@ -70,7 +95,7 @@ See also: [Radio operation](./Radio-operation#basic-operation--configuration) an
 Check these points:
 
 1. Make sure you are in `channel mode`, not `frequency mode`.
-1. Make sure the channel is assigned to a scan list with `ScList` or by long-pressing `5 NOAA`.
+1. Make sure the channel is assigned to a scan list with `ScList` or with its [shortcut](./Scanning#assigning-a-channel-to-a-scan-list).
 1. Make sure the currently active scan list is not empty.
 1. If needed, switch to another valid scan list while scanning.
 
@@ -80,11 +105,11 @@ See also: [Scanning](./Scanning#memory-channels-scanning) and [Button functions]
 
 ## I cannot tune the FM broadcast station I want
 
-First make sure that the compatible `Broadcast FM` overlay app is installed in Fusion with [UV Studio](./UV-Studio#apps). `F + 0 FM`, long-press `0 FM`, and the `FM RADIO` programmable action only launch that app; a double error beep means that no compatible app currently provides the shortcut.
+First make sure that the compatible `Broadcast FM` overlay app is installed with [UV Studio](./UV-Studio#apps). `F + 0`, long-press `0`, and the `FM RADIO` programmable action only launch that app; a double error beep means that no compatible app currently provides the shortcut.
 
 You may simply be using the wrong FM broadcast range.
 
-While FM broadcast reception is active, long-press `1 BAND` to cycle through the available FM ranges:
+While FM broadcast reception is active, press `BAND` to cycle through the available FM ranges:
 
 * `87.5` to `108 MHz`
 * `76` to `108 MHz`
@@ -164,7 +189,6 @@ Check these points:
 
 1. make sure the radio is not charging through `USB-C` while you check it
 1. use `BatTxt = VOLTAGE` or open `SysInf`
-1. make sure `BatTyp` matches the battery pack you are using
 1. compare the displayed voltage with a multimeter
 1. if needed, readjust `BatCal`
 
@@ -175,19 +199,6 @@ Important reminder:
 
 See also: [Radio operation](./Radio-operation#battery-display-type-and-calibration) and [Menu](./Menu#hidden-menu).
 
-## The external microphone PTT behaves differently
-
-This is a known behavior on some hardware revisions.
-
-Documented differences include:
-
-* TX may wait until RX is clear before transmitting
-* DTMF tones or the 1750 Hz tone may be cut off quickly
-
-The internal side `PTT` does not show those issues in the documented cases.
-
-See also: [Button functions](./Button-functions#external-microphone).
-
 ## The radio goes to sleep unexpectedly
 
 Check these menus:
@@ -197,24 +208,15 @@ Check these menus:
 
 If `SetOff` is not `OFF`, the radio can enter sleep mode after inactivity even while scanning, as long as no reception occurs.
 
-FoxHunt and Beacon intentionally ignore `SetOff`. If the radio remains awake in either application, leave it with `EXIT` before diagnosing the inactivity timer. Since `v6.0.0`, they are independent applications.
+FoxHunt and Beacon intentionally ignore `SetOff`. If the radio remains awake in either application, leave it with `EXIT` before diagnosing the inactivity timer.
 
 See also: [Radio operation](./Radio-operation#about-the-setoff-menu).
 
-## Navigation seems to move in the wrong direction
+## My shortcuts on the number keys do not match this wiki
 
-If menu navigation or some controls seem to move in the wrong direction, check the hidden-menu item `SetNav` first.
+The UV-K10 Pro has two keypad profiles, selected with `KeyMap`: `K1` follows the UV-K1 shortcuts, and `K10` follows the legends printed on the keys. Check which one is active.
 
-This firmware cannot reliably detect by itself whether it is running on a `UV-K1` or a `UV-K5`. Because of that, the navigation style had to be exposed as a menu setting.
-
-`SetNav` lets you choose between:
-
-* `LEFT / RIGHT / UV-K1`
-* `UP / DOWN / UV-K5(8)`
-
-This does not change the feature itself. It only changes the navigation style used by the firmware, and therefore how the controls should be read on your radio.
-
-See also: [Getting started](./Getting-started#model-differences) and [Menu](./Menu#hidden-menu).
+See also: [Button functions](./Button-functions#number-keys).
 
 ## Buttons do not do what I expect
 

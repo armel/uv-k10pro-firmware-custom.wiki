@@ -1,14 +1,16 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-EPIRB-406/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-EPIRB-406/).
 
 # EPIRB 406
 
-This page documents the `EPIRB 406` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `EPIRB 406` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1. In the controls below, `UP/LEFT` and `DOWN/RIGHT` refer to these equivalent keys.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
 `EPIRB 406` is a receive-only decoder for first-generation Cospas-Sarsat 406 MHz distress-beacon messages. It decodes every location format defined by C/S T.001 Issue 4 Revision 11, including standard, national, RLS, ELT(DT), and user-location messages. It displays the beacon's 15-hexadecimal identifier, country code, protocol, position when available, self-test/long/short status, internal or external position source, `121.5 MHz` homing flag, BCH validation results, burst RSSI, and decoder counters.
+
+![EPIRB 406 showing a decoded test beacon](images/epirb406.png)
 
 Before launching the app, select FM with wide bandwidth on the receive VFO. `406.031 MHz` covers the first-generation channels from approximately `406.025` to `406.040 MHz`. Launch the app while no burst is in progress so that it can measure the noise floor. It detects a burst about `10 dB` above that floor and samples it for up to `900 ms`.
 
@@ -16,7 +18,7 @@ The five most recent decoded messages are kept in RAM, newest first. The fixed h
 
 | Key | Action |
 | --- | --- |
-| `UP/LEFT` or `DOWN/RIGHT` | Scroll the selected message; at an end, press again to select the newer or older message |
+| `UP` or `DOWN` | Scroll the selected message; at an end, press again to select the newer or older message |
 | `*` | Switch between normal and compact views; the selected view is saved on exit |
 | `4` or `6` | Tune `−5 kHz` or `+5 kHz` from the selected VFO, up to `±50 kHz` |
 | `5` | Return to the selected VFO frequency |
@@ -30,7 +32,7 @@ The five most recent decoded messages are kept in RAM, newest first. The fixed h
 
 The speaker is off by default and is not required for decoding: the app continues sampling the receiver's audio signal internally while the speaker is muted. The message history is lost when the app exits. The tuning offset is also temporary and exists only while the app is running. The display remains lit while waiting for bursts, and frames with invalid BCH data are identified rather than silently presented as valid messages.
 
-Every decoded message plays three `1536 Hz` alert beeps, even when monitoring audio is muted. The flashlight then blinks until a key acknowledges the decode; that first key does nothing else. Reception continues while the lamp blinks, and the lamp is switched off when the app exits.
+Every decoded message plays three `1536 Hz` alert beeps, even when monitoring audio is muted.
 
 ## Homing with Sig Finder
 

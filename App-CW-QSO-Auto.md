@@ -1,11 +1,15 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-CW-QSO-Auto/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-CW-QSO-Auto/).
 
 # CW QSO Auto
 
-This page documents the `CW QSO Auto` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `CW QSO Auto` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 `CW QSO Auto` sends up to 16 personalized Morse messages. Each slot has a number, a display name, and message content. The app supports letters, digits, spaces, `/`, `?`, and a dynamic `{RST}` field. Personalization is packaged into the `.app` file with the offline editor supplied by the application author; installing a fresh default file overwrites that personalization, so keep the customized file as a backup.
+
+![CW QSO Auto with message 01 selected](images/cwqsoauto.png)
+
+CW QSO Auto does not use the `MyCall` setting: the callsign is part of the text of the messages, written with the offline editor.
 
 ## Controls
 

@@ -1,11 +1,13 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-CW-Keyer/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-CW-Keyer/).
 
 # CW Keyer
 
-This page documents the `CW Keyer` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `CW Keyer` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 `CW Keyer` sends manually keyed A1A-style carrier Morse on the selected transmit VFO. It uses only `PTT` and the radio's `SIDE1` / `SIDE2` keys. Passive straight keys and paddles connected through USB-C are handled by the separate [CW USB](./App-CW-USB) app.
+
+![CW Keyer main screen](images/cwkeyer.png)
 
 The VFO must use FM, although the over-the-air signal is an unmodulated carrier rather than FM audio. A receiving station therefore needs CW or SSB mode to hear a tone; an FM receiver only hears its squelch open and close.
 
@@ -47,7 +49,7 @@ Transmission is refused and `TX OFF` is shown if the VFO is not in FM, the resid
 
 ## Upgrading from earlier CW Keyer builds
 
-Updating CW Keyer in place preserves its tagged settings. If you used the old combined USB input in a pre-v6.3 app, keep/update CW Keyer in its existing slot and install CW USB in another slot. CW USB starts with separate defaults; copy important values manually, especially `XTAL`.
+Updating CW Keyer in place preserves its tagged settings. CW USB keeps separate settings; copy important values manually, especially `XTAL`.
 
 ## Related pages
 

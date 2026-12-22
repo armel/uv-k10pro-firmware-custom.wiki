@@ -1,11 +1,13 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-CW-Mem/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-CW-Mem/).
 
 # CW Mem
 
-This page documents the `CW Mem` overlay application for Fusion in firmware `v7.0.0`. Install it together with a compatible `CW Keyer` or `CW USB` app using [UV Studio](./UV-Studio#apps).
+This page documents the `CW Mem` overlay application for Fusion in firmware `v8.0.0`. Install it together with a compatible `CW Keyer` or `CW USB` app using [UV Studio](./UV-Studio#apps).
 
 `CW Mem` is a nine-message Morse keyer. Press `7` in CW Keyer or in an armed CW USB session to open it with the keyer's speed, tone, break-in, crystal correction, speaker, and tuning offset. After a message, touch the key or paddle—or press `PTT` or `EXIT`—to return to the keyer on the same frequency.
+
+![CW Mem with its nine messages](images/cwmem.png)
 
 Opening CW Mem directly from the app launcher does not provide keyer settings or a return target; the app therefore asks you to open it from a keyer.
 
@@ -21,7 +23,7 @@ Opening CW Mem directly from the app launcher does not provide keyer settings or
 | `6` | `QRZ?` |
 | `7`–`9` | Custom messages edited with CW Mem Edit |
 
-`<call>` comes from CW Mem Edit or falls back to CHIRP message line 1. `<NR>` is a saved serial number from 1 to 9999.
+`<call>` is the radio's [`MyCall`](./Menu#main-menu) callsign. When it is empty, the app shows `Set MyCall` and the messages go out without a callsign. `<NR>` is a saved serial number from 1 to 9999.
 
 ## Controls
 

@@ -1,14 +1,16 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Snake/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-Snake/).
 
 # Snake
 
-This page documents the `Snake` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `Snake` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1. In the controls below, `UP/LEFT` and `DOWN/RIGHT` refer to these equivalent keys.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
 `Snake` is a classic Nokia-style game played on a `31 × 13` grid. Eat the food to grow the snake and score `10` points. Hitting the border or the snake's own body ends the game. The best score is saved between launches.
+
+![Snake game](images/snake.png)
 
 | Key | Action |
 | --- | --- |

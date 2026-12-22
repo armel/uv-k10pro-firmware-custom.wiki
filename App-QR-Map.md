@@ -1,11 +1,13 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-QR-Map/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-QR-Map/).
 
 # QR Map
 
-This page documents the `QR Map` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps).
+This page documents the `QR Map` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps).
 
 `QR Map` displays a position handed over by another overlay application as a QR code. A phone can scan the code and open the decoded position on a map without requiring the coordinates to be typed manually. [EPIRB 406](./App-EPIRB-406) opens QR Map with key `7` after a valid beacon position has been selected.
+
+![QR Map showing a position as a QR code](images/qrmap.png)
 
 ## Use
 
@@ -17,7 +19,7 @@ This page documents the `QR Map` overlay application for Fusion in firmware `v7.
 The backlight stays on while the QR code is displayed. When QR Map is launched directly from the app launcher, or receives no valid position, it shows an explanatory page instead of a code.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
 | Key | Format | QR-code content |
 | --- | --- | --- |

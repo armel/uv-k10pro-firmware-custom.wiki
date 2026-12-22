@@ -1,14 +1,19 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Sonde-RS41/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-Sonde-RS41/).
 
 # Sonde RS41
 
-This page documents the `Sonde RS41` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `Sonde RS41` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+
+> [!TIP]
+> The [Sonde](./App-Sonde) app decodes the M10, M20, MRZ, and RS41 in one application and can find the type by itself. Install this single-type app only if you want one decoder in fewer Flash pages.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1. In the controls below, `UP/LEFT` and `DOWN/RIGHT` refer to these equivalent keys.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
-`Sonde RS41` is a receive-only decoder for standard Vaisala RS41 radiosondes. It validates the STATUS and position sub-blocks of common `320-byte`, `4800 bit/s` frames, then displays the eight-character serial number, latitude, longitude, altitude, vertical speed, horizontal speed, heading, and battery voltage. Positive vertical speed means that the sonde is climbing. The v7 app supports both the classic GPS layout and the newer multi-GNSS layout used by RSM415 mainboards.
+`Sonde RS41` is a receive-only decoder for standard Vaisala RS41 radiosondes. It validates the STATUS and position sub-blocks of common `320-byte`, `4800 bit/s` frames, then displays the eight-character serial number, latitude, longitude, altitude, vertical speed, horizontal speed, heading, and battery voltage. Positive vertical speed means that the sonde is climbing. The app supports both the classic GPS layout and the newer multi-GNSS layout used by RSM415 mainboards.
+
+![Sonde RS41 showing decoded telemetry](images/sonders41.png)
 
 Set the receive VFO to the sonde's published frequency in FM with wide bandwidth before launching the app. Operational RS41 sondes are normally found in the `400.15–406 MHz` meteorological band. The speaker is not required for decoding and is off by default.
 

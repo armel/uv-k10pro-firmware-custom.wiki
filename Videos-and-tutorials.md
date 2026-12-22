@@ -1,11 +1,14 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/Videos-and-tutorials/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/Videos-and-tutorials/).
 
 # Videos and tutorials
 
 This page points to the `F4HWN` YouTube channel as a companion to the written wiki.
 
 The wiki remains the best reference for menus, exact wording, and step-by-step checks. The videos are useful when you want to see the radio, the screen, and the workflow in real conditions.
+
+> [!NOTE]
+> Most of these videos were made with a UV-K1 or a UV-K5. The menus and the principles are the same on the UV-K10 Pro, but the keypad, the shortcuts, and some features differ. When they do, follow the written pages.
 
 ## F4HWN YouTube channel
 

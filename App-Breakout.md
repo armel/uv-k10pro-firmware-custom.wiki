@@ -1,19 +1,21 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Breakout/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-Breakout/).
 
 # Breakout
 
-This page documents the `Breakout` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `Breakout` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 > [!NOTE]
-> Navigation follows `SetNav`: use `UP` / `DOWN` on UV-K5 or `LEFT` / `RIGHT` on UV-K1. In the controls below, `UP/LEFT` and `DOWN/RIGHT` refer to these equivalent keys.
+> On the UV-K10 Pro, `UP` / `DOWN` are the `LEFT` / `RIGHT` keys.
 
 `Breakout` is a compact brick-breaking game with 18 bricks, five starting balls, score, and level tracking. Clearing the wall starts the next level and awards an extra ball.
 
+![Breakout game](images/breakout.png)
+
 | Key | Action |
 | --- | --- |
-| `4` or `UP/LEFT` | Move the paddle left |
-| `0` or `DOWN/RIGHT` | Move the paddle right |
+| `4` or `UP` | Move the paddle left |
+| `0` or `DOWN` | Move the paddle right |
 | `M` | Pause or resume; after `GAME OVER`, start the prepared new game |
 | `EXIT` | Exit the application |
 

@@ -1,11 +1,13 @@
 > 🌐 **Translate**  
-> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/App-Hell-Maze/).
+> Automatic translation is available via Google Translate: [Open translated version](https://translate.google.com/translate?sl=auto&u=https://github.com/armel/uv-k10pro-firmware-custom/wiki/App-Hell-Maze/).
 
 # Hell Maze
 
-This page documents the `Hell Maze` overlay application for Fusion in firmware `v7.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
+This page documents the `Hell Maze` overlay application for Fusion in firmware `v8.0.0`. Install the app version matching the running firmware with [UV Studio](./UV-Studio#apps), then launch it from `F + 7`.
 
 `Hell Maze` is a first-person maze shooter rendered on the radio's `128 × 64` monochrome display. Its fixed-point raycaster draws distance-dithered brick, stone, and pillar walls, a dotted floor, scaled enemies hidden correctly behind walls, and the player's weapon.
+
+![Hell Maze game](images/hellmaze.png)
 
 Seven demons move through the maze. A demon that sees the player approaches and attacks at close range for ten health points every half second. Two hits defeat an enemy. Eliminate all seven to clear the maze; reaching zero health ends the game.
 
